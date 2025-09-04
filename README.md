@@ -124,6 +124,30 @@ The @agent-team-configurator automatically sets up your perfect AI development t
 [Browse all agents →](agents/)
 
 
+## ⚙️ Configuration
+
+### Setting Default Model for Agents
+
+You can configure the default Claude model for all agents using Claude Code's settings.json:
+
+**Project-specific** (applies to current project):
+```json
+// .claude/settings.json
+{
+  "model": "opus"  // or "sonnet", "haiku"
+}
+```
+
+**Global** (applies to all projects):
+```json
+// ~/.claude/settings.json
+{
+  "model": "opus"
+}
+```
+
+Individual agents can still override this by specifying `model` in their frontmatter.
+
 ## 🔥 Why Teams Beat Solo AI
 
 - **Specialized Expertise**: Each agent masters their domain with deep, current knowledge
